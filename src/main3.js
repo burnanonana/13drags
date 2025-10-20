@@ -8,6 +8,6 @@ circle2.addEventListener('touchmove', e => {
     circle2.style.top = `${touch.clientY - 40}px`;
 
     const radius = Math.floor(Math.random() * 31) + 20;
-    circle.style.borderRadius = `${radius}%`;
+    circle2.style.borderRadius = `${radius}%`;
 
 }, {passive:false});

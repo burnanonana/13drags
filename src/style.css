@@ -43,3 +43,128 @@ body {
     border-radius: 50%;
     touch-action: none;
 }
+
+#square {
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    top: 100px;
+    left: 100px;
+    position: absolute;
+    touch-action: none;
+}
+
+#square-2 {
+    width: 100px;
+    height: 100px;
+    background-color: violet;
+    top: 100px;
+    left: 100px;
+    position: absolute;
+    touch-action: none;
+    text-align: center;
+    line-height: 100px;
+    font-size: 30px;
+}
+
+#square-3 {
+    width: 100px;
+    height: 100px;
+    background-color: yellowgreen;
+    top: 100px;
+    left: 100px;
+    position: absolute;
+    touch-action: none;
+    text-align: center;
+    line-height: 100px;
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#basket {
+    top: 100px;
+    left: 100px;
+    position: fixed;
+    font-size: 150px;
+    transform: translateX(-50%);
+    
+}
+
+.apple {
+    position: absolute;
+    font-size: 24px;
+}
+
+#face {
+    width: 250px;
+    top: 100px;
+    left: 70px;
+    position: relative;
+}
+
+#hat {
+    top: 20px;
+    left: 145px;
+    position: absolute;
+    font-size: 100px;
+}
+
+#square-4 {
+    width: 100px;
+    height: 100px;
+    background-color: aquamarine;
+    top: 100px;
+    left: 100px;
+    position: absolute;
+    touch-action: none;
+    text-align: center;
+    line-height: 100px;
+    font-size: 50px;
+    font-weight: normal;
+}
+
+#doll {
+  font-size: 150px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  touch-action: none;
+}
+
+#text {
+    width: 100px;
+    height: 50px;
+    background-color: aquamarine;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    touch-action: none;
+    text-align: center;
+    line-height: 50px;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+#text-1 {
+    font-size: 60px;
+    color: greenyellow;
+    text-shadow: 0px 0px 20px greenyellow;
+    position: absolute;
+    touch-action: none;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-weight: bold;
+}
+
+#face1 {
+    width: 150px;
+    top: 50%;
+    left: 190px;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    touch-action: none;
+    opacity: 1;
+}
